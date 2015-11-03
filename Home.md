@@ -24,6 +24,11 @@ All predicted fusions are subject to in silico validation using our CTAT [Fusion
 
    Information is forthcoming
 
+## Single cell cancer transcriptome analysis
+
+   Information is forthcoming
+
+
 ## Questions, comments, etc?
 
 Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
