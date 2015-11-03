@@ -6,5 +6,9 @@ The Trinity Cancer Transcriptome Analysis Toolkit (CTAT) aims to provide tools f
 
     Information is forthcoming.
 
+## De novo transcriptome Assembly of Cancer-specific Transcripts
+
+We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes).
+
 ## Fusion Transcript Detection
 
