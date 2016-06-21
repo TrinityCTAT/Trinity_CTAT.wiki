@@ -26,7 +26,11 @@ All predicted fusions are subject to in silico validation using our CTAT [Fusion
 
 ## Single cell cancer transcriptome analysis
 
-   Information is forthcoming
+  Inferring large-scale copy number variation (CNV) from single cell data:
+
+   <https://github.com/broadinstitute/inferCNV>
+
+  More info is forthcoming.
 
 
 ## Questions, comments, etc?
