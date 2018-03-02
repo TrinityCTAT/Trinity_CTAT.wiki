@@ -41,3 +41,9 @@ Among these efforts, we developed an application [inferCNV](https://github.com/b
 ## Questions, comments, etc?
 
 Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
+
+## Funding
+
+Trinity CTAT is funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
+
+
