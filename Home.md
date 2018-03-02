@@ -2,6 +2,8 @@
 
 The Trinity Cancer Transcriptome Analysis Toolkit (CTAT) aims to provide tools for leveraging RNA-Seq to gain insights into the biology of cancer transcriptomes. Bioinformatics tool support is provided for mutation detection, fusion transcript identification, de novo transcript assembly of cancer-specific transcripts, lincRNA classification, and foreign transcript detection (viruses, microbes).  CTAT is funded by the [National Cancer Institute Informatics Technology for Cancer Research (NCI ITCR)](http://itcr.nci.nih.gov/) program.  CTAT software tools and pipelines are made available here and are most easily accessible for point-and-click execution via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu): <https://galaxy.ncgas-trinity.indiana.edu>.
 
+>Note, we are currently in the process of migrating all our Trinity CTAT Galaxy modules into both [Galaxy Main](https://usegalaxy.org/) and [Firecloud](https://software.broadinstitute.org/firecloud/) to increase access of the cancer research community to Trinity CTAT and cancer data resources.
+
 ## Mutation Detection
 
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, filtering based on CRAVAT, and interactive data exploration using IGV web. Initially a 2-pass STAR alignment is performed followed by a series of GATK tools for variant calling. To aid in interpretation, variants are further annotated using several RNA editing databases (DARNED, RADAR), cancer specific features (COSMIC), and general variant information (dbSNP, SnpEff). CRAVAT is then used to score variants as cancer drivers (CHASM scores) or pathogenic (VEST scores). The mutation detection system adds value to GATK variant calling with tiered filtering. Initially, a comprehensive VCF file with conservative filtering is created. A VCF file additionally filtered based on annotation sources is then provided (for example filtering known RNA editing events and common variants). Final filtering is focused on reducing variants to a short list of predicted cancer-focused variants (which is made available as a VCF file). To aid users in data exploration, an interactive IGV web browser has been integrated directly into Galaxy giving an immediate customized view of the final cancer-focused variants.
@@ -22,22 +24,19 @@ Following are the conda installations for these tools:
 3. [Fusion-Inspector](https://bioconda.github.io/recipes/fusion-inspector/README.html)
 4. [GMAP-Fusion](https://bioconda.github.io/recipes/gmap-fusion/README.html)
 
-## LincRNA Classification
+## LncRNA Classification
 
-   Information is forthcoming
+For identification and classification of long noncoding RNAs, we developed [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input.
 
 ## Foreign Transcript Detection
 
-   Information is forthcoming
+For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml) and Kraken (https://ccb.jhu.edu/software/kraken/), leveraging RNA-Seq reads and reconstructed transcripts.  This work is being done in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
 
 ## Single cell cancer transcriptome analysis
 
-  Inferring large-scale copy number variation (CNV) from single cell data:
+Analysis of single cell transcriptome data to better understand cancer heterogeneity is a growing focus of Trinity CTAT.  We are working to update our existing computational components to better leverage single cell transcriptome data, including identifying mutations and fusion transcripts that contribute to tumor heterogeneity.  
 
-   <https://github.com/broadinstitute/inferCNV>
-
-  More info is forthcoming.
-
+Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
 
 ## Questions, comments, etc?
 
