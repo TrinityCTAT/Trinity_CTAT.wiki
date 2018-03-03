@@ -30,7 +30,7 @@ For identification and classification of long noncoding RNAs, we developed [Slnc
 
 ## Foreign Transcript Detection
 
-For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml) and Kraken (https://ccb.jhu.edu/software/kraken/), leveraging RNA-Seq reads and reconstructed transcripts.  This work is being done in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
+For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml) and [Kraken] (https://ccb.jhu.edu/software/kraken/), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
 
 ## Single cell cancer transcriptome analysis
 
