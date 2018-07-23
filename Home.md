@@ -29,11 +29,15 @@ All predicted fusions are subject to in silico validation using our CTAT [Fusion
 
 ## LncRNA Classification
 
-For identification and classification of long noncoding RNAs, we developed [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input.
+For identification and classification of long noncoding RNAs, we developed [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input. 
+
+[lncrna wiki](https://github.com/NCIP/ctat-lncrna/wiki) explains conda and Galaxy toolshed installation.
 
 ## Foreign Transcript Detection
 
 For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml) and [Kraken](https://ccb.jhu.edu/software/kraken/), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
+
+[ctat-metagenomics wiki](https://github.com/NCIP/ctat-metagenomics/wiki) explains conda and Galaxy toolshed installation. 
 
 ## Single cell cancer transcriptome analysis
 
