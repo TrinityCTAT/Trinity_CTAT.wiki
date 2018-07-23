@@ -2,7 +2,7 @@
 
 The Trinity Cancer Transcriptome Analysis Toolkit (CTAT) aims to provide tools for leveraging RNA-Seq to gain insights into the biology of cancer transcriptomes. Bioinformatics tool support is provided for mutation detection, fusion transcript identification, de novo transcript assembly of cancer-specific transcripts, lincRNA classification, and foreign transcript detection (viruses, microbes).  CTAT is funded by the [National Cancer Institute Informatics Technology for Cancer Research (NCI ITCR)](http://itcr.nci.nih.gov/) program.  CTAT software tools and pipelines are made available here and are most easily accessible for point-and-click execution via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu): <https://galaxy.ncgas-trinity.indiana.edu>.
 
->Note, we are currently in the process of migrating all our Trinity CTAT Galaxy modules into both [Galaxy Main](https://usegalaxy.org/) and [Firecloud](https://software.broadinstitute.org/firecloud/) to increase access of the cancer research community to Trinity CTAT and cancer data resources.
+>Note, we are currently in the process of migrating all our Trinity CTAT Galaxy modules [Firecloud](https://software.broadinstitute.org/firecloud/) to increase access of the cancer research community to Trinity CTAT and cancer data resources.
 
 ## Mutation Detection
 
@@ -14,19 +14,13 @@ For local execution, the Trinity CTAT mutation pipeline is available at:
 
 ## De novo transcriptome Assembly of Cancer-specific Transcripts
 
-We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes).
+We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes). Installation of this tool can be through [conda or Galaxy toolshed](https://github.com/DISCASM/DISCASM/wiki) as well.
 
 ## Fusion Transcript Detection
 
 Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [DISCASM/GMAP-fusion](https://github.com/DISCASM/DISCASM/wiki) to leverage de novo transcriptome assembly for fusion detection.  In addition, we leverage [PRADA](http://bioinformatics.mdanderson.org/main/PRADA:Overview) and [SOAPfuse](http://soap.genomics.org.cn/soapfuse.html) as additional accurate sources of fusion predictions.
 
 All predicted fusions are subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
-
-Following are the conda installations for these tools:
-1. [Star-Fusion](https://bioconda.github.io/recipes/star-fusion/README.html)
-2. [DISCASM](https://bioconda.github.io/recipes/discasm/README.html)
-3. [Fusion-Inspector](https://bioconda.github.io/recipes/fusion-inspector/README.html)
-4. [GMAP-Fusion](https://bioconda.github.io/recipes/gmap-fusion/README.html)
 
 ## LncRNA Classification
 
