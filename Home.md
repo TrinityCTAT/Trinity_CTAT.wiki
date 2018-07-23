@@ -22,10 +22,10 @@ Detection of cancer fusion transcripts in CTAT is a multi-pronged process involv
 
 All predicted fusions are subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
-FusionInspector conda and Galaxy toolshed installation details can be found in this [wiki](https://github.com/FusionInspector/FusionInspector/wiki).
-GMAP-fusion conda and Galaxy toolshed installation details can be found in this [wiki](https://github.com/GMAP-fusion/GMAP-fusion/wiki).
-STAR-Fusion conda and Galaxy toolshed installation details can be found in this [wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki).
-DISCASM conda and Galaxy toolshed installation details can be found in this [wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki).
+[FusionInspector wiki](https://github.com/FusionInspector/FusionInspector/wiki) explains conda and Galaxy toolshed installation.
+[GMAP-fusion wiki](https://github.com/GMAP-fusion/GMAP-fusion/wiki) explains conda and Galaxy toolshed installation.
+[STAR-Fusion wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki) explains conda and Galaxy toolshed installation.
+[DISCASM wiki](https://github.com/DISCASM/DISCASM/wiki) explains conda and Galaxy toolshed installation.
 
 ## LncRNA Classification
 
