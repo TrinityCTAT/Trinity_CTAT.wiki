@@ -22,6 +22,12 @@ Detection of cancer fusion transcripts in CTAT is a multi-pronged process involv
 
 All predicted fusions are subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
+FusionInspector conda and Galaxy toolshed installation details can be found in this [wiki](https://github.com/FusionInspector/FusionInspector/wiki).
+GMAP-fusion conda and Galaxy toolshed installation details can be found in this [gmap-wiki]
+(https://github.com/GMAP-fusion/GMAP-fusion/wiki).
+STAR-Fusion conda and Galaxy toolshed installation details can be found in this [star-wiki]
+(https://github.com/STAR-Fusion/STAR-Fusion/wiki).
+
 ## LncRNA Classification
 
 For identification and classification of long noncoding RNAs, we developed [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input.
