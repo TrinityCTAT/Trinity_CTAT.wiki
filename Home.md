@@ -45,6 +45,9 @@ Analysis of single cell transcriptome data to better understand cancer heterogen
 
 Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
 
+## Installation
+All Trinity CTAT tools apart from cloning from can be installed via [Galaxy Toolshed](https://github.com/NCIP/Trinity_CTAT_galaxy/wiki) or through Bioconda.
+
 ## Questions, comments, etc?
 
 Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
