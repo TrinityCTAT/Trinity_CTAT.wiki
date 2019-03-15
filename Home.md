@@ -45,7 +45,7 @@ Among these efforts, we developed an application [inferCNV](https://github.com/b
 
 For Trinity CTAT applications, we aim to enable installation from a variety of sources:
 
-- Software releases from GitHub
+- Software releases from GitHub (** minimum for all projects **)
 - git cloning the 'master' branch from GitHub, which should reflect the most current release.
 - Bioconda
 - Docker, Singularity
