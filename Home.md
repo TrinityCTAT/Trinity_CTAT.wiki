@@ -12,12 +12,6 @@ The Trinity Cancer Transcriptome Analysis Toolkit (CTAT) aims to provide tools f
 
 The Trinity CTAT Mutations Pipeline is available at <https://github.com/NCIP/ctat-mutations/wiki>
 
-## De novo transcriptome Assembly of Cancer-specific Transcripts
-
-We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes). Installation of this tool can be through [conda or Galaxy toolshed](https://github.com/DISCASM/DISCASM/wiki) as well.
-
-The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DISCASM/wiki>
-
 ## Fusion Transcript Detection
 
 <img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=200 />
@@ -39,6 +33,13 @@ FusionInspector ships with STAR-Fusion above as a companion module, but can also
 Analysis of single cell transcriptome data to better understand cancer heterogeneity is a growing focus of Trinity CTAT.  We are working to update our existing computational components to better leverage single cell transcriptome data, including identifying mutations and fusion transcripts that contribute to tumor heterogeneity.  
 
 Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
+
+## De novo transcriptome Assembly of Cancer-specific Transcripts
+
+We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes). Installation of this tool can be through [conda or Galaxy toolshed](https://github.com/DISCASM/DISCASM/wiki) as well.
+
+The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DISCASM/wiki>
+
 
 ## LncRNA Classification
 
