@@ -20,13 +20,13 @@ The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DI
 
 ## Fusion Transcript Detection
 
-<img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=125 />
+<img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=200 />
 
 Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [DISCASM/GMAP-fusion](https://github.com/DISCASM/DISCASM/wiki) to leverage de novo transcriptome assembly for fusion detection.  In addition, we leverage [PRADA](http://bioinformatics.mdanderson.org/main/PRADA:Overview) and [SOAPfuse](http://soap.genomics.org.cn/soapfuse.html) as additional accurate sources of fusion predictions.
 
 The Trinity CTAT STAR-Fusion Pipeline is available at <https://github.com/STAR-Fusion/STAR-Fusion/wiki>
 
-<img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=200 />
+<img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=150 />
 
 All predicted fusions can be subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
