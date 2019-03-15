@@ -30,7 +30,7 @@ The Trinity CTAT STAR-Fusion Pipeline is available at <https://github.com/STAR-F
 
 All predicted fusions can be subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
-FusionInspector comes with STAR-Fusion above but can be downloaded and installed separately as well. FusionInspector can be found at <https://github.com/FusionInspector/FusionInspector/wiki>
+FusionInspector ships with STAR-Fusion above as a companion module, but can also be downloaded and installed separately if needed. FusionInspector can be found at <https://github.com/FusionInspector/FusionInspector/wiki>
 
 ## Single cell cancer transcriptome analysis
 
