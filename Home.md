@@ -43,6 +43,8 @@ For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/s
 
 ## Single cell cancer transcriptome analysis
 
+<img src="https://github.com/broadinstitute/inferCNV/wiki/images/infercnv.logo.png" width=200 />
+
 Analysis of single cell transcriptome data to better understand cancer heterogeneity is a growing focus of Trinity CTAT.  We are working to update our existing computational components to better leverage single cell transcriptome data, including identifying mutations and fusion transcripts that contribute to tumor heterogeneity.  
 
 Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
