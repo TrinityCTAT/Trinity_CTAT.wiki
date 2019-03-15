@@ -14,20 +14,29 @@ The Trinity CTAT Mutations Pipeline is available at <https://github.com/NCIP/cta
 
 We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the de novo assembly of cancer-specific transcripts.  DISCASM restricts de novo transcriptome assembly to those reads that map discordantly or fail to map to the reference genome sequence. Such transcripts are enriched for those that target regions that are restructured or altogether missing from the human reference genome, such as fusion transcripts or those derived from foreign sources (viruses, microbes). Installation of this tool can be through [conda or Galaxy toolshed](https://github.com/DISCASM/DISCASM/wiki) as well.
 
+The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DISCASM/wiki>
+
 ## Fusion Transcript Detection
 
 <img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=200 />
 
 Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [DISCASM/GMAP-fusion](https://github.com/DISCASM/DISCASM/wiki) to leverage de novo transcriptome assembly for fusion detection.  In addition, we leverage [PRADA](http://bioinformatics.mdanderson.org/main/PRADA:Overview) and [SOAPfuse](http://soap.genomics.org.cn/soapfuse.html) as additional accurate sources of fusion predictions.
 
+The Trinity CTAT STAR-Fusion Pipeline is available at <https://github.com/STAR-Fusion/STAR-Fusion/wiki>
+
 <img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=100 />
 
 All predicted fusions are subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
-[FusionInspector wiki](https://github.com/FusionInspector/FusionInspector/wiki) explains conda and Galaxy toolshed installation.
-[GMAP-fusion wiki](https://github.com/GMAP-fusion/GMAP-fusion/wiki) explains conda and Galaxy toolshed installation.
-[STAR-Fusion wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki) explains conda and Galaxy toolshed installation.
-[DISCASM wiki](https://github.com/DISCASM/DISCASM/wiki) explains conda and Galaxy toolshed installation.
+FusionInspector comes with STAR-Fusion above but can be downloaded and installed separately as well. FusionInspector can be found at <https://github.com/FusionInspector/FusionInspector/wiki>
+
+## Single cell cancer transcriptome analysis
+
+<img src="https://github.com/broadinstitute/inferCNV/wiki/images/infercnv.logo.png" width=200 />
+
+Analysis of single cell transcriptome data to better understand cancer heterogeneity is a growing focus of Trinity CTAT.  We are working to update our existing computational components to better leverage single cell transcriptome data, including identifying mutations and fusion transcripts that contribute to tumor heterogeneity.  
+
+Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
 
 ## LncRNA Classification
 
@@ -41,13 +50,7 @@ For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/s
 
 [ctat-metagenomics wiki](https://github.com/NCIP/ctat-metagenomics/wiki) explains conda and Galaxy toolshed installation. 
 
-## Single cell cancer transcriptome analysis
 
-<img src="https://github.com/broadinstitute/inferCNV/wiki/images/infercnv.logo.png" width=200 />
-
-Analysis of single cell transcriptome data to better understand cancer heterogeneity is a growing focus of Trinity CTAT.  We are working to update our existing computational components to better leverage single cell transcriptome data, including identifying mutations and fusion transcripts that contribute to tumor heterogeneity.  
-
-Among these efforts, we developed an application [inferCNV](https://github.com/broadinstitute/inferCNV) to identify largescale copy number variations (CNV) evident from single cell expression data.  Many more contributions are expected to follow shortly.
 
 ## Installation
 
