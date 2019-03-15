@@ -26,7 +26,7 @@ Detection of cancer fusion transcripts in CTAT is a multi-pronged process involv
 
 The Trinity CTAT STAR-Fusion Pipeline is available at <https://github.com/STAR-Fusion/STAR-Fusion/wiki>
 
-<img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=100 />
+<img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=200 />
 
 All predicted fusions are subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
