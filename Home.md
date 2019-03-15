@@ -42,9 +42,10 @@ Among these efforts, we developed an application [inferCNV](https://github.com/b
 
 ## LncRNA Classification
 
-For identification and classification of long noncoding RNAs, we developed [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input. 
+For identification and classification of long noncoding RNAs, we employ [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input. 
 
-[lncrna wiki](https://github.com/NCIP/ctat-lncrna/wiki) explains conda and Galaxy toolshed installation.
+Trinity CTAT provides several levels of access to Slncky, as described on the [CTAT-lncrna wiki](https://github.com/NCIP/ctat-lncrna/wiki)
+
 
 ## Foreign Transcript Detection
 
