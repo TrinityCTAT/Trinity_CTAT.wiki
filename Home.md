@@ -61,7 +61,7 @@ For Trinity CTAT applications, we aim to enable installation from a variety of s
 - git cloning the 'master' branch from GitHub, which should reflect the most current release.
 - Bioconda
 - Docker, Singularity
-- the [FireCloud cloud computing framework](https://software.broadinstitute.org/firecloud/)
+- the [Terra cloud computing framework](https://terra.bio/)
 - Galaxy: [Galaxy Main](https://usegalaxy.org/) or [Trinity CTAT Galaxy](https://galaxy.ncgas-trinity.indiana.edu)
 
 >See each of the separate project repos for tool-specific installation options. 
