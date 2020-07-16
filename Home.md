@@ -16,15 +16,15 @@ The Trinity CTAT Mutations Pipeline is available at <https://github.com/NCIP/cta
 
 <img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=200 />
 
-Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [DISCASM/GMAP-fusion](https://github.com/DISCASM/DISCASM/wiki) to leverage de novo transcriptome assembly for fusion detection.  In addition, we leverage [PRADA](http://bioinformatics.mdanderson.org/main/PRADA:Overview) and [SOAPfuse](http://soap.genomics.org.cn/soapfuse.html) as additional accurate sources of fusion predictions.
-
-The Trinity CTAT STAR-Fusion Pipeline is available at <https://github.com/STAR-Fusion/STAR-Fusion/wiki>
+Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [TrinityFusion](https://github.com/trinityrnaseq/TrinityFusion/wiki) to leverage de novo transcriptome assembly for fusion detection.  
 
 <img src="https://github.com/FusionInspector/FusionInspector/wiki/images/FusionInspectorsvg.png" width=150 />
 
 All predicted fusions can be subject to in silico validation using our CTAT [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki), which re-evaluates the evidence for fusions predicted by any of the above methods, re-scores the predictions, and uses [Trinity](http://trinityrnaseq.github.io) to de novo reconstruct likely fusion transcript sequences. 
 
 FusionInspector ships with STAR-Fusion above as a companion module, but can also be downloaded and installed separately if needed. FusionInspector can be found at <https://github.com/FusionInspector/FusionInspector/wiki>
+
+STAR-Fusion and TrinityFusion are published in [Genome Biology volume 20, Article number: 213 (2019)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
 
 ## Single cell cancer transcriptome analysis
 
@@ -40,20 +40,17 @@ We developed [DISCASM](https://github.com/DISCASM/DISCASM/wiki) to assist in the
 
 The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DISCASM/wiki>
 
+DISCASM is a module used by our [TrinityFusion](https://github.com/trinityrnaseq/TrinityFusion/wiki) software, and has been demonstrated of [reconstructing tumor viruses present within cancer RNA-seq data sets](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
+
 
 ## LncRNA Classification
 
 For identification and classification of long noncoding RNAs, we employ [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input. 
 
-Trinity CTAT provides several levels of access to Slncky, as described on the [CTAT-lncrna wiki](https://github.com/NCIP/ctat-lncrna/wiki)
-
 
 ## Foreign Transcript Detection
 
-For foreign transcript detection, we leverage [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml) and [Kraken](https://ccb.jhu.edu/software/kraken/), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
-
-[ctat-metagenomics wiki](https://github.com/NCIP/ctat-metagenomics/wiki) explains conda and Galaxy toolshed installation. 
-
+For foreign transcript detection, we leverage [KrakenUniq](https://github.com/fbreitwieser/krakenuniq), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
 
 
 ## Installation
