@@ -26,6 +26,14 @@ FusionInspector ships with STAR-Fusion above as a companion module, but can also
 
 STAR-Fusion and TrinityFusion are published in [Genome Biology volume 20, Article number: 213 (2019)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
 
+## CTAT-Splicing Detection and Annotation of Aberrant Splicing Isoforms in Cancer
+
+Certain introns are more likely to be relevant to cancer biology, representing cancer-specific isoforms that may result from alternative splicing or stem from intra-gene genomic deletions. For example, EGFR-vIII, EGFR-IVa, and EGFR-IVb are known oncogenic isoforms of the EGFR gene that are often found in glioblastomas and result from intra-gene deletion of exons that are observed as skipped in expressed isoforms. Another well-known example is a deletion of exon 19 in the MET gene, frequently found in lung cancers. Other splicing patterns that are relevant to cancer biology are evident from comparing large transcriptome data sets of tumor and normal tissues.
+
+Our [CTAT-Splicing Module](https://github.com/NCIP/CTAT-SPLICING/wiki) interfaces nicely with other components of Trinity CTAT and you can run it as a post-process to mutation and/or fusion detection to generate cancer splicing reports.
+
+
+
 ## Single cell cancer transcriptome analysis
 
 <img src="https://github.com/broadinstitute/inferCNV/wiki/images/infercnv.logo.png" width=200 />
