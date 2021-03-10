@@ -64,6 +64,9 @@ For identification and classification of long noncoding RNAs, we employ [Slncky]
 
 For foreign transcript detection, we leverage [KrakenUniq](https://github.com/fbreitwieser/krakenuniq), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
 
+## Virus Integration Site Identification
+
+We developed VirusIntegrationFinder[https://github.com/broadinstitute/CTAT-VirusIntegrationFinder] to identify sites of viral integration in the human genome.  This is particularly relevant to human papillomavirus (HPV) but can be used to explore other types of viruses too.
 
 ## Human and SARS-CoV-2 RNA-Seq
 
