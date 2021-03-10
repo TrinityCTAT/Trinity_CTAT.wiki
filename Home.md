@@ -26,6 +26,8 @@ FusionInspector ships with STAR-Fusion above as a companion module, but can also
 
 STAR-Fusion and TrinityFusion are published in [Genome Biology volume 20, Article number: 213 (2019)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
 
+An example [Terra](https://app.terra.bio/) workspace is available [here](https://app.terra.bio/#workspaces/ctat-firecloud/STAR-Fusion).
+
 ## CTAT-Splicing Detection and Annotation of Aberrant Splicing Isoforms in Cancer
 
 <img src="images/ctat_splicing.png" />
@@ -61,6 +63,23 @@ For identification and classification of long noncoding RNAs, we employ [Slncky]
 ## Foreign Transcript Detection
 
 For foreign transcript detection, we leverage [KrakenUniq](https://github.com/fbreitwieser/krakenuniq), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
+
+
+## Human and SARS-CoV-2 RNA-Seq
+
+For analysing human and SARS-CoV-2 RNA-Seq bulk or single cell data, we developed the [rna_seq_sars_cov_2 workflow](https://github.com/broadinstitute/rna_seq_sars_cov_2).
+
+Features:
+
+* Aligns to human and SARS-CoV-2 genomes
+* Quantifies gene expression using RSEM (bulk and Smart-Seq2) or cellranger count (10x single cell)
+* Jointly recalibrates base quality scores using reads from human and SARS-CoV-2 genomes
+* Calls variants from SARS-CoV-2 and human reads
+* Assembles SARS-CoV-2 genome using Trinity
+* Aligns assembled genome to reference using minimap2
+* Computes UMAP embedding, clusters, find differentially expressed genes, and provides visualization
+  using [cumulus]((https://cumulus.readthedocs.io/)) (10x or Smart-Seq2 single cell data)
+
 
 
 ## Installation
