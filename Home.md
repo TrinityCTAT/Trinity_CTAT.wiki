@@ -66,7 +66,7 @@ For foreign transcript detection, we leverage [KrakenUniq](https://github.com/fb
 
 ## Virus Integration Site Identification
 
-We developed VirusIntegrationFinder[https://github.com/broadinstitute/CTAT-VirusIntegrationFinder] to identify sites of viral integration in the human genome.  This is particularly relevant to human papillomavirus (HPV) but can be used to explore other types of viruses too.
+We developed (VirusIntegrationFinder)[https://github.com/broadinstitute/CTAT-VirusIntegrationFinder] to identify sites of viral integration in the human genome.  This is particularly relevant to human papillomavirus (HPV) but can be used to explore other types of viruses too.
 
 ## Human and SARS-CoV-2 RNA-Seq
 
