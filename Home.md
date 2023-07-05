@@ -14,6 +14,7 @@ The Trinity CTAT Mutations Pipeline is available at <https://github.com/NCIP/cta
 
 ## Fusion Transcript Detection
 
+### Fusion Transcript Detection with Illumina RNA-seq
 <img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png"  width=200 />
 
 Detection of cancer fusion transcripts in CTAT is a multi-pronged process involving the use of several alternative individual methods for predicting fusions followed by in silico validation and annotation.  Software tools developed as part of CTAT include [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) as a highly efficient reference genome read-mapping approach, and [TrinityFusion](https://github.com/trinityrnaseq/TrinityFusion/wiki) to leverage de novo transcriptome assembly for fusion detection.  
@@ -27,6 +28,13 @@ FusionInspector ships with STAR-Fusion above as a companion module, but can also
 STAR-Fusion and TrinityFusion are published in [Genome Biology volume 20, Article number: 213 (2019)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
 
 An example [Terra](https://app.terra.bio/) workspace is available [here](https://app.terra.bio/#workspaces/ctat-firecloud/STAR-Fusion).
+
+### Fusion Detection Using Long Reads (PacBio Iso-seq, MAS-seq, or ONT transcriptomes)
+
+We provide [ctat-LR-fusion](https://github.com/TrinityCTAT/CTAT-LR-fusion/wiki) for detecting fusion transcripts using long read transcriptome sequencing data.  This includes PacBio Iso-seq, MAS-seq, or ONT transcriptome sequencing data.  Like FusionInspector, igv-reports is used to provide interactive visualizations for navigating the supporting evidence for detected fusion transcripts.
+
+If you additionally have matched Illumina data, you can include those to assist with fusion transcript expression quantification and fusion splicing isoform resolution.
+
 
 ## CTAT-Splicing Detection and Annotation of Aberrant Splicing Isoforms in Cancer
 
