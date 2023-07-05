@@ -110,3 +110,7 @@ Our efforts related to building a Trinity Cancer Transcriptome Analysis Toolkit 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=9ky5NwV45qY" target="_blank">
 <img src="http://img.youtube.com/vi/9ky5NwV45qY/0.jpg" 
 alt="Trinity CTAT on Youtube" width="240" height="180" border="10" /></a>
+
+# Questions, comments, etc?
+
+Contact us via our google group: https://groups.google.com/forum/#!forum/trinity_ctat_users
