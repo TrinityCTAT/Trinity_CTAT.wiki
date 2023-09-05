@@ -62,35 +62,9 @@ The Trinity CTAT DISCASM Pipeline is available at <https://github.com/DISCASM/DI
 
 DISCASM is a module used by our [TrinityFusion](https://github.com/trinityrnaseq/TrinityFusion/wiki) software, and has been demonstrated of [reconstructing tumor viruses present within cancer RNA-seq data sets](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9).
 
-
-## LncRNA Classification
-
-For identification and classification of long noncoding RNAs, we employ [Slncky](https://slncky.github.io/).  From a set of reconstructed transcripts, slncky identifies a high-quality set of lncRNA candidates and searches for conserved lncRNAs using a sensitive noncoding aligning method. Trinity genome-free de novo reconstructed transcripts or genome-based transcript reconstructions can be leveraged as input. 
-
-
-## Foreign Transcript Detection
-
-For foreign transcript detection, we leverage [KrakenUniq](https://github.com/fbreitwieser/krakenuniq), leveraging RNA-Seq reads and Trinity-reconstructed transcripts.  Our efforts here are being carried out in collaboration with the group of [Steven Salzberg at JHU](https://www.bme.jhu.edu/faculty_staff/steven-l-salzberg-phd/).
-
-## Virus Integration Site Identification
+## Virus Content and Genome Integration Site Identification
 
 We developed [VirusIntegrationFinder](https://github.com/broadinstitute/CTAT-VirusIntegrationFinder) to identify sites of viral integration in the human genome.  This is particularly relevant to human papillomavirus (HPV) but can be used to explore other types of viruses too.
-
-## Human and SARS-CoV-2 RNA-Seq
-
-For analysing human and SARS-CoV-2 RNA-Seq bulk or single cell data, we developed the [rna_seq_sars_cov_2 workflow](https://github.com/broadinstitute/rna_seq_sars_cov_2).
-
-Features:
-
-* Aligns to human and SARS-CoV-2 genomes
-* Quantifies gene expression using RSEM (bulk and Smart-Seq2) or cellranger count (10x single cell)
-* Jointly recalibrates base quality scores using reads from human and SARS-CoV-2 genomes
-* Calls variants from SARS-CoV-2 and human reads
-* Assembles SARS-CoV-2 genome using Trinity
-* Aligns assembled genome to reference using minimap2
-* Computes UMAP embedding, clusters, find differentially expressed genes, and provides visualization
-  using [cumulus]((https://cumulus.readthedocs.io/)) (10x or Smart-Seq2 single cell data)
-
 
 
 ## Installation
