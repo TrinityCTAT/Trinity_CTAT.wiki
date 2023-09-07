@@ -12,6 +12,11 @@ The Trinity Cancer Transcriptome Analysis Toolkit (CTAT) aims to provide tools f
 
 The Trinity CTAT Mutations Pipeline is available at <https://github.com/NCIP/ctat-mutations/wiki>
 
+### Neoantigen prediction from RNA-seq
+
+Extending the CTAT-Mutations pipeline to explore neoantigen prediction with [pVACseq](https://pvactools.readthedocs.io/en/latest/), we have the [CTAT-pVACseq pipeline](https://github.com/broadinstitute/CTAT-pVACseq/wiki).
+
+
 ## Fusion Transcript Detection
 
 ### Fusion Transcript Detection with Illumina RNA-seq
